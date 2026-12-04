@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widgetRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg"
+    android:orientation="vertical"
+    android:padding="7dp">
+
+    <!-- Шапка виджета -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="4dp"
+        android:paddingBottom="3dp">
+
+        <ImageView
+            android:layout_width="7dp"
+            android:layout_height="7dp"
+            android:layout_marginEnd="6dp"
+            android:src="@drawable/widget_dot" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Автобусы 49 • 55"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="5dp"
+            android:text="МСК"
+            android:textColor="#CCBAE6FD"
+            android:textSize="10sp"
+            android:textStyle="bold" />
+
+        <TextClock
+            android:id="@+id/widgetClock"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:format12Hour="HH:mm:ss"
+            android:format24Hour="HH:mm:ss"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:timeZone="Europe/Moscow" />
+    </LinearLayout>
+
+    <!-- Разделитель под шапкой -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginBottom="3dp"
+        android:background="#4038BDF8" />
+
+    <!-- Тело виджета: 2 равные половины (49 и 55) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <!-- Левая половина: № 49 -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:paddingEnd="4dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:paddingBottom="2dp"
+                android:text="№ 49"
+                android:textColor="#00D2FF"
+                android:textSize="12.5sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="horizontal">
+
+                <!-- 49 Захарова -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginEnd="3dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="3dp"
+                        android:background="@drawable/widget_header_bg"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:paddingHorizontal="2dp"
+                        android:paddingVertical="3dp">
+
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:text="Захарова" android:textColor="#E0F2FE" android:textSize="9.5sp" android:textStyle="bold" />
+                        <Chronometer android:id="@+id/tv49ZBadge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:textColor="#FFFFFF" android:textSize="9.5sp" android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/widget_col_bg"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:paddingVertical="3dp">
+
+                        <TextView android:id="@+id/tv49ZPast1" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#7394A3B8" android:textSize="10sp" />
+                        <TextView android:id="@+id/tv49ZPast2" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#9994A3B8" android:textSize="10sp" />
+                        <TextView android:id="@+id/tv49ZPast3" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#CC94A3B8" android:textSize="10sp" />
+                        <TextView android:id="@+id/tv49ZNext1" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1.25" android:gravity="center" android:shadowColor="#D900D2FF" android:shadowDx="0" android:shadowDy="0" android:shadowRadius="8" android:text="--:--" android:textColor="#38E8FF" android:textSize="12.5sp" android:textStyle="bold" />
+                        <TextView android:id="@+id/tv49ZNext2" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#F2FFFFFF" android:textSize="10.5sp" />
+                        <TextView android:id="@+id/tv49ZNext3" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#D9FFFFFF" android:textSize="10.5sp" />
+                        <TextView android:id="@+id/tv49ZNext4" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#BFFFFFFF" android:textSize="10.5sp" />
+                        <TextView android:id="@+id/tv49ZNext5" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#A6FFFFFF" android:textSize="10.5sp" />
+                        <TextView android:id="@+id/tv49ZNext6" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#8CFFFFFF" android:textSize="10.5sp" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- 49 Радиогорка -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="3dp"
+                        android:background="@drawable/widget_header_bg"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:paddingHorizontal="2dp"
+                        android:paddingVertical="3dp">
+
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:text="Радиогорка" android:textColor="#E0F2FE" android:textSize="9.5sp" android:textStyle="bold" />
+                        <Chronometer android:id="@+id/tv49RBadge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:textColor="#FFFFFF" android:textSize="9.5sp" android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/widget_col_bg"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:paddingVertical="3dp">
+
+                        <TextView android:id="@+id/tv49RPast1" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#7394A3B8" android:textSize="10sp" />
+                        <TextView android:id="@+id/tv49RPast2" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#9994A3B8" android:textSize="10sp" />
+                        <TextView android:id="@+id/tv49RPast3" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#CC94A3B8" android:textSize="10sp" />
+                        <TextView android:id="@+id/tv49RNext1" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1.25" android:gravity="center" android:shadowColor="#D900D2FF" android:shadowDx="0" android:shadowDy="0" android:shadowRadius="8" android:text="--:--" android:textColor="#38E8FF" android:textSize="12.5sp" android:textStyle="bold" />
+                        <TextView android:id="@+id/tv49RNext2" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#F2FFFFFF" android:textSize="10.5sp" />
+                        <TextView android:id="@+id/tv49RNext3" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#D9FFFFFF" android:textSize="10.5sp" />
+                        <TextView android:id="@+id/tv49RNext4" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#BFFFFFFF" android:textSize="10.5sp" />
+                        <TextView android:id="@+id/tv49RNext5" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#A6FFFFFF" android:textSize="10.5sp" />
+                        <TextView android:id="@+id/tv49RNext6" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#8CFFFFFF" android:textSize="10.5sp" />
+                    </LinearLayout>
+                </LinearLayout>
+
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Вертикальная линия между 49 и 55 -->
+        <ImageView
+            android:layout_width="1dp"
+            android:layout_height="match_parent"
+            android:background="#4038BDF8" />
+
+        <!-- Правая половина: № 55 -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:paddingStart="4dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:paddingBottom="2dp"
+                android:text="№ 55"
+                android:textColor="#00D2FF"
+                android:textSize="12.5sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="horizontal">
+
+                <!-- 55 Захарова -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginEnd="3dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="3dp"
+                        android:background="@drawable/widget_header_bg"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:paddingHorizontal="2dp"
+                        android:paddingVertical="3dp">
+
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:text="Захарова" android:textColor="#E0F2FE" android:textSize="9.5sp" android:textStyle="bold" />
+                        <Chronometer android:id="@+id/tv55ZBadge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:textColor="#FFFFFF" android:textSize="9.5sp" android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/widget_col_bg"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:paddingVertical="3dp">
+
+                        <TextView android:id="@+id/tv55ZPast1" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#7394A3B8" android:textSize="10sp" />
+                        <TextView android:id="@+id/tv55ZPast2" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#9994A3B8" android:textSize="10sp" />
+                        <TextView android:id="@+id/tv55ZPast3" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#CC94A3B8" android:textSize="10sp" />
+                        <TextView android:id="@+id/tv55ZNext1" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1.25" android:gravity="center" android:shadowColor="#D900D2FF" android:shadowDx="0" android:shadowDy="0" android:shadowRadius="8" android:text="--:--" android:textColor="#38E8FF" android:textSize="12.5sp" android:textStyle="bold" />
+                        <TextView android:id="@+id/tv55ZNext2" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#F2FFFFFF" android:textSize="10.5sp" />
+                        <TextView android:id="@+id/tv55ZNext3" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#D9FFFFFF" android:textSize="10.5sp" />
+                        <TextView android:id="@+id/tv55ZNext4" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#BFFFFFFF" android:textSize="10.5sp" />
+                        <TextView android:id="@+id/tv55ZNext5" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#A6FFFFFF" android:textSize="10.5sp" />
+                        <TextView android:id="@+id/tv55ZNext6" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#8CFFFFFF" android:textSize="10.5sp" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- 55 Радиогорка -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="3dp"
+                        android:background="@drawable/widget_header_bg"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:paddingHorizontal="2dp"
+                        android:paddingVertical="3dp">
+
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:text="Радиогорка" android:textColor="#E0F2FE" android:textSize="9.5sp" android:textStyle="bold" />
+                        <Chronometer android:id="@+id/tv55RBadge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:textColor="#FFFFFF" android:textSize="9.5sp" android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/widget_col_bg"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:paddingVertical="3dp">
+
+                        <TextView android:id="@+id/tv55RPast1" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#7394A3B8" android:textSize="10sp" />
+                        <TextView android:id="@+id/tv55RPast2" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#9994A3B8" android:textSize="10sp" />
+                        <TextView android:id="@+id/tv55RPast3" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#CC94A3B8" android:textSize="10sp" />
+                        <TextView android:id="@+id/tv55RNext1" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1.25" android:gravity="center" android:shadowColor="#D900D2FF" android:shadowDx="0" android:shadowDy="0" android:shadowRadius="8" android:text="--:--" android:textColor="#38E8FF" android:textSize="12.5sp" android:textStyle="bold" />
+                        <TextView android:id="@+id/tv55RNext2" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#F2FFFFFF" android:textSize="10.5sp" />
+                        <TextView android:id="@+id/tv55RNext3" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#D9FFFFFF" android:textSize="10.5sp" />
+                        <TextView android:id="@+id/tv55RNext4" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#BFFFFFFF" android:textSize="10.5sp" />
+                        <TextView android:id="@+id/tv55RNext5" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#A6FFFFFF" android:textSize="10.5sp" />
+                        <TextView android:id="@+id/tv55RNext6" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:text="--:--" android:textColor="#8CFFFFFF" android:textSize="10.5sp" />
+                    </LinearLayout>
+                </LinearLayout>
+
+            </LinearLayout>
+        </LinearLayout>
+
+    </LinearLayout>
+</LinearLayout>
